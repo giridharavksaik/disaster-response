@@ -1,0 +1,35 @@
+<web-app>
+<servlet>
+	<servlet-name>First</servlet-name>
+	<servlet-class>Signup</servlet-class>
+</servlet>
+<servlet-mapping>
+	<servlet-name>First</servlet-name>
+	<url-pattern>/signup</url-pattern>
+</servlet-mapping>
+<servlet>
+	<servlet-name>second</servlet-name>
+	<servlet-class>Login</servlet-class>
+</servlet>
+<servlet-mapping>
+	<servlet-name>second</servlet-name>
+	<url-pattern>/login</url-pattern>
+</servlet-mapping>
+
+<servlet>
+	<servlet-name>third</servlet-name>
+	<servlet-class>Age</servlet-class>
+</servlet>
+<servlet-mapping>
+	<servlet-name>third</servlet-name>
+	<url-pattern>/age</url-pattern>
+</servlet-mapping>
+<servlet>
+	<servlet-name>forth</servlet-name>
+	<servlet-class>Name</servlet-class>
+</servlet>
+<servlet-mapping>
+	<servlet-name>forth</servlet-name>
+	<url-pattern>/name</url-pattern>
+</servlet-mapping>
+</web-app>

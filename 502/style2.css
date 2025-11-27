@@ -1,0 +1,96 @@
+
+	body{
+	padding:0;
+	margin:0;
+	
+	
+	}
+
+	.main{
+		justify-content:center;
+		margin-top:none;
+		box-sizing:border box;
+		width:40%;
+		max-width:40vh;
+		position:absolute;
+		left:50%;
+		margin-bottom:5vh;
+		
+		transform:translate(-40%,40%);
+		background:#fff;
+		padding:5vh 6vh 7vh;
+		text-align:center;
+		border-radius:4vh;
+		box-shadow:2vh 1vh 1vh;
+		background-color:#00bfff;
+	}
+
+
+	#user{
+		width:30vh;
+		height:5vh;
+		border-radius:4vh;
+	}
+
+
+	#pass{
+		width:30vh;
+		height:5vh;
+		border-radius:4vh;
+		position:relative;
+		
+	}
+
+
+	#title{
+		width:35vh;
+		color:rgb(46,77,128);
+		margin-left:3vh;
+	}
+
+
+	#check{
+		color: white;
+	}
+
+
+	#btn{
+		width:10vh;
+		height:5vh;
+		color:skyblue;
+		background:blue;
+		border-radius:4vh;
+		
+	}
+
+
+	#btn:hover{
+		color:white;
+	}
+
+
+
+
+
+	.eye{
+		position:absolute;
+	}
+
+
+	#hide1{
+		display:none;
+	}
+
+	#name,#lock,#submit{
+		color:red;
+		width:30vh;
+	}
+	span {
+		color:red;
+	}
+	span i{
+		color:green;
+	}
+	i{
+		position:relative;
+	}

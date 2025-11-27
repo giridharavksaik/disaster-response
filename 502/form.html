@@ -1,0 +1,40 @@
+<html>
+<head>
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<script src="https://kit.fontawesome.com/8b4fb68416.js" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="style2.css">
+</head>
+<center><body background="11.webp">
+<form action="login" method="POST">
+<div class="main">
+<i id="icon" class="fa-solid fa-user-large fa-4x"></i>
+<h1 id="title">Login</h1>
+
+<div class="name">
+<i class="fa-solid fa-user"></i>
+<input type="text" placeholder="Username" id="user" name="t1"/>
+<span id="name"></span>
+</div><br>
+<div class="pass">
+<i class="fa-solid fa-lock"></i>
+<input type="password" placeholder="password" id="pass" name="t2"/>
+
+<span class="eye" onClick="myfun()">
+<i id="hide1" class="fa-solid fa-eye"></i>
+<i id="hide2" class="fa-solid fa-eye-slash"></i>
+</span><br>
+<span id="lock"></span>
+</div><br>
+
+<div>
+<a href="forgot.html">forgot password?</a><br><br>
+<input type="checkbox" id="check" required/>I agree to the privacy & policy<br><br>
+if not registered><a href="signup1.html" target="_blank" style="text-decoration:none">Register</a>
+<input type="submit" value="login" id="btn"/>
+<span id="submit"></span>
+</div>
+</form>
+
+<script src="clg.js"></script>
+</body></center>
+</html>
